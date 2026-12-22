@@ -52,4 +52,4 @@ The directory contains 9 specific audit files, each focusing on a distinct techn
 
 ## Related resources
 
-[Workspace overview](../README.md) · [Claude Code audit checklists](../claude-code-starter/.claude/audits/)
+[Workspace overview](../README.md) · [Claude Code audit checklists](../.claude/audits/)

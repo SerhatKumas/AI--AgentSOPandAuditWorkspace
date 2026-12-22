@@ -19,8 +19,8 @@
 - **Rollback:** <how to revert; are migrations reversible?>
 
 ## Checklist
-- [ ] Tests added/updated and passing
-- [ ] Lint & type check pass
+- [ ] Examples and affected guides reviewed
+- [ ] Workspace link and JSON checks pass
 - [ ] Docs/README/env updated if needed
 - [ ] No secrets or debug code committed
 - [ ] Self-reviewed the diff

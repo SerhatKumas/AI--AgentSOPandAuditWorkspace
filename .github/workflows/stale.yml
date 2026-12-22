@@ -1,11 +1,6 @@
-## Auto-triage stale issues and PRs. Universal — no language assumptions.
-## Tune the day counts and exempt labels to your team's taste, or delete if you
-## prefer manual triage.
 name: Stale
 
 on:
-  schedule:
-    - cron: "0 2 * * *" # daily at 02:00 UTC
   workflow_dispatch:
 
 permissions:

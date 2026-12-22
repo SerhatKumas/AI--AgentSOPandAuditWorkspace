@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(python3 .github/check_workspace.py)"
+    ]
+  }
+}

@@ -26,4 +26,4 @@ This directory contains standardized semantic guidelines and development convent
 
 ## Related resources
 
-[Workspace overview](../README.md) · [Claude Code project rules](../claude-code-starter/.claude/rules/)
+[Workspace overview](../README.md) · [Claude Code project rules](../.claude/rules/)

@@ -7,7 +7,8 @@ a path, directory, or "everything").
 
 1. Determine scope. Default to the diff vs. the main branch (`git diff main...HEAD`);
    if `$ARGUMENTS` names a path, audit that instead.
-2. Work through the relevant checklists in `.claude/audits/`:
+2. For a guide or SOP, check accuracy, naming, links, actionable steps and evidence requirements. Compare with the relevant document in `System Audit Files/`, `Naming Convention FIles/` or `SOP - Agent.md Files/`. Mark system behavior without evidence as unverified.
+   For implementation reviews, work through the relevant checklists in `.claude/audits/`:
    - `security-checklist.md`
    - `code-quality-checklist.md`
    - `performance-checklist.md` (if perf-sensitive code changed)

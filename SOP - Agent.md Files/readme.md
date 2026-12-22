@@ -300,4 +300,4 @@ Used blindly, they:
 
 ## Related resources
 
-[Workspace overview](../README.md) · [Claude Code agents](../claude-code-starter/.claude/agents/)
+[Workspace overview](../README.md) · [Claude Code agents](../.claude/agents/)

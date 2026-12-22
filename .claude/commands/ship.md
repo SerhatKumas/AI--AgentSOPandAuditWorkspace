@@ -5,8 +5,7 @@ description: Pre-flight check before opening a PR — verify, audit, and prepare
 Run pre-flight checks on the current change before it ships. Target: `$ARGUMENTS`
 (defaults to the current branch's diff vs. main).
 
-1. **Verify** — run the project's test, lint, and typecheck commands (see
-   `CLAUDE.md`). Report actual results. Stop and surface anything red.
+1. **Verify** — run the workspace verification steps in `CLAUDE.md`. Report actual results. Stop and surface anything red.
 2. **Self-review** — run the `code-reviewer` subagent on the diff; summarize
    must-fix items.
 3. **Security pass** — run the `security-auditor` subagent if the change touches
