@@ -23,3 +23,7 @@ This directory contains standardized semantic guidelines and development convent
 * **Onboarding:** These documents should be thoroughly reviewed by every new engineer joining the project during their onboarding week.
 * **Code Review Standard:** The rules detailed in these conventions serve as the ultimate objective source of truth during Code Reviews. Pull requests that significantly deviate from these structures should be requested for changes until corrected.
 * **Continuous Updates:** Technology and team practices naturally evolve. When they do, these convention files must be updated via a reviewed Pull Request so that the engineering team always relies on a single, living source of truth.
+
+## Related resources
+
+[Workspace overview](../README.md) · [Claude Code project rules](../claude-code-starter/.claude/rules/)

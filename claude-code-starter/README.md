@@ -1,7 +1,6 @@
 # Claude Code Starter
 
-> A fork-and-go scaffold for building software with [Claude Code](https://claude.com/claude-code) —
-> the "Spring Initializr" for vibe coding.
+A reusable Claude Code template from the [Agent SOP and Audit Workspace](../README.md).
 
 ## What is this?
 
@@ -22,7 +21,7 @@ immediately get:
 - ✅ **Audit checklists** — for security, code quality, performance, accessibility, releases
 - 🧰 **Templates** — PR, ADR, and issue scaffolds
 - 🔧 **Settings** — least-privilege permissions so Claude stops asking about safe commands
-- 🚦 **CI** — language-agnostic GitHub Actions that work the moment you fork
+- 🚦 **CI** — language-agnostic GitHub Actions that run from your project root
 
 It's **language- and framework-agnostic** on purpose. The defaults apply to almost
 any project; you fill in your stack-specific bits where marked.
@@ -136,23 +135,20 @@ plus PR/issue templates that mirror the `.claude/templates/` formats.
 
 ## Getting started
 
-### Option A — Start a brand-new project from this template
-1. Click **“Use this template”** on GitHub (or `git clone` and delete `.git`).
-2. Follow [Configure it for your project](#configure-it-for-your-project) below.
+### New project
 
-### Option B — Add it to an existing project
-Copy the scaffold into your repo's root:
+From the workspace root, copy the starter into a new sibling directory. This includes hidden files and leaves the workspace history behind.
 
-```bash
-# from the parent dir of both folders
-cp -r claude-code-starter/.claude    your-project/.claude
-cp -r claude-code-starter/.github    your-project/.github    # skip if you already have one
-cp    claude-code-starter/CLAUDE.md  your-project/CLAUDE.md
-cp    claude-code-starter/.gitignore your-project/.gitignore  # or merge the .claude entries
+```sh
+mkdir ../my-project && cp -R claude-code-starter/. ../my-project/
+git init ../my-project
 ```
 
-> Already have a `.github/` or `.gitignore`? **Merge** rather than overwrite — copy in
-> only the files/lines you want (e.g. add `.claude/settings.local.json` to your ignore file).
+Replace the starter README and review the license, contribution guide and workflows before publishing.
+
+### Existing project
+
+Compare the starter with your project and merge the files you need. Start with `CLAUDE.md` and `.claude/`. Add `.claude/settings.local.json` to your project's `.gitignore`. Review `.github/` separately before enabling workflows or Dependabot. Preserve existing settings and license notices.
 
 ### Configure it for your project
 1. **Edit [CLAUDE.md](CLAUDE.md).** Replace every `<PLACEHOLDER>` — project name, tech
@@ -183,7 +179,7 @@ and will pull in skills, agents, and commands as they become relevant.
 ## Continuous integration
 
 The included GitHub Actions are **deliberately language-agnostic** — they only run
-checks that apply to almost any repo, so they work the moment you fork:
+checks that apply to almost any repo, so they run from your project root:
 
 - **Repo hygiene** — blocks merge-conflict markers and oversized files; warns on
   stray `TODO`/`FIXME`/`debugger`.
@@ -236,4 +232,4 @@ across the CLI, the desktop and web apps, and the IDE extensions.
 
 ---
 
-Made to be forked. Contributions, issues, and stars welcome. 🌟
+Submit starter changes in the workspace under `claude-code-starter/`.

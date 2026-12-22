@@ -49,3 +49,7 @@ The directory contains 9 specific audit files, each focusing on a distinct techn
 1. **Scheduling:** Audits should be scheduled proactively. Consider maintaining an audit calendar across the engineering team (e.g., Security Audit every quarter, Cost Audit monthly).
 2. **Execution:** Assign a technical lead or domain expert to own the audit. They should duplicate the relevant `.md` file, fill it out with current system findings, action items, and status updates, and save it in a designated "Completed Audits" location.
 3. **Follow-up:** Every audit should result in actionable tickets (e.g., Jira/Linear) assigned to the team for remediation, prioritized depending on the severity of the findings.
+
+## Related resources
+
+[Workspace overview](../README.md) · [Claude Code audit checklists](../claude-code-starter/.claude/audits/)

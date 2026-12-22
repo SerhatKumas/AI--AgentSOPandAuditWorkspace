@@ -298,3 +298,6 @@ Used blindly, they:
 
 **Build like an engineer, not a prompt.**
 
+## Related resources
+
+[Workspace overview](../README.md) · [Claude Code agents](../claude-code-starter/.claude/agents/)

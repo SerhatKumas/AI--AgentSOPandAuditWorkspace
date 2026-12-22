@@ -1,10 +1,28 @@
-# Software Development SOP, Audits, & Agent Prompts Workspace
+# Agent SOP and Audit Workspace
 
-Welcome to the **Software Development SOP and Audit Workspace**. This repository serves as a centralized source of truth for engineering standards, generative AI agent prompts, comprehensive system audit procedures, and strict architectural naming conventions. 
+Use this workspace to choose engineering standards, run a system audit, or set up Claude Code in a project.
 
-By following the documentation in this repository, development teams can ensure high-quality, predictable, and secure software delivery while leveraging AI-assisted coding tools reliably and effectively.
+| Task | Start here |
+| --- | --- |
+| Set up Claude Code | [Claude Code Starter](claude-code-starter/README.md#getting-started) |
+| Choose a role-specific prompt | [Agent SOPs](SOP%20-%20Agent.md%20Files/readme.md) |
+| Review a system | [System audits](System%20Audit%20Files/README.md) |
+| Name APIs, branches and releases | [Naming conventions](Naming%20Convention%20FIles/README.md) |
 
----
+## Get the workspace
+
+```sh
+git clone https://github.com/SerhatKumas/AI--AgentSOPandAuditWorkspace.git
+cd AI--AgentSOPandAuditWorkspace
+```
+
+Or select **Code → Download ZIP** on GitHub and extract the archive.
+
+## Use the Claude Code starter
+
+The [starter](claude-code-starter/) contains project instructions, rules, agents, commands, skills, audit checklists and optional GitHub workflows. Its settings and workflows stay inside the template until you copy them into a project root. Review permissions and replace the placeholders in [CLAUDE.md](claude-code-starter/CLAUDE.md) before use. The [MIT license](claude-code-starter/LICENSE) covers the starter.
+
+For a quick review, use the [starter checklists](claude-code-starter/.claude/audits/). For a full assessment, use the domain audits below.
 
 ## Token Usage Warning
 
@@ -17,7 +35,7 @@ Many of the files in this repository (specifically within the `SOP - Agent.md Fi
 
 ## 📂 Folder Structure & Usage Guide
 
-This repository is intuitively organized into three distinct, highly focused directories:
+The following reference collections can be used independently of Claude Code.
 
 ### 1. `Naming Convention FIles/`
 * **What it is:** A collection of exact semantic rules for naming everything across the software lifecycle.
@@ -43,30 +61,6 @@ This repository is intuitively organized into three distinct, highly focused dir
 
 ---
 
-## 🚀 Getting Started
-
-### Cloning the Repository
-
-To use these files on your local machine or integrate them deeply into your team's knowledge base, clone the repository via Git:
-
-```bash
-# Using HTTPS
-git clone https://github.com/YOUR_USERNAME/software-dev-sop-workspace.git
-
-# Using SSH
-git clone git@github.com:YOUR_USERNAME/software-dev-sop-workspace.git
-
-```
-*(Make sure to replace `YOUR_USERNAME/software-dev-sop-workspace.git` with your actual repository URL).*
-
-### Direct Download
-If you do not wish to use Git, you can download the repository directly:
-1. Click the green **Code** button at the top right of the repository page.
-2. Select **Download ZIP**.
-3. Extract the folder into your preferred local environment.
-
----
-
 ## 👤 Author & Contributions
 
 **Author:** Serhat Kumas
@@ -74,7 +68,7 @@ If you do not wish to use Git, you can download the repository directly:
 - Email: serhatkumas@outlook.com
 - LinkedIn: [linkedin.com/in/serhatkumas](https://www.linkedin.com/in/serhatkumas/)
 - GitHub: [github.com/SerhatKumas](https://github.com/SerhatKumas)
-- Website: [serhatkumas.github.io](serhatkumas.github.io)
+- Website: [serhatkumas.github.io](https://serhatkumas.github.io/)
 
 This compilation of software engineering standards represents industry best practices synthesized for modern, AI-assisted development teams. If you are using this within a startup or enterprise, you are highly encouraged to fork the repository and tailor the agent prompts, internal naming rules, and audit schedules to fit your specific tech stack. 
 
